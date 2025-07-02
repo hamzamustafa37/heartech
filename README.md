@@ -16,3 +16,6 @@ It correctly bundles React in production mode and optimizes the build for the be
 
 
 readme is changed!
+
+Imran Ahmad
+a passionate software engineer who wants to develop softwares that can ease the life of people.
