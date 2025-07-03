@@ -17,4 +17,9 @@ It correctly bundles React in production mode and optimizes the build for the be
 My name is Minahil Umar , new intern in ALphabridge 
 hehe
 
+### 👤 Minahil Umar
+
+- 💻 Intern 
+- 📚 Studying Artificial Intelligence at GCU Lahore
+
 
